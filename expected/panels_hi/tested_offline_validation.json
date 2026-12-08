@@ -1,0 +1,273 @@
+{
+  "mode": "offline",
+  "stage": "both",
+  "models": [
+    "Heart_c0",
+    "Heart_c1",
+    "Heart_c7",
+    "Heart_c8"
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "runtime": {
+    "implementation": "Python standard library"
+  },
+  "checks": {
+    "chrombpnet_per_fold.tsv": {
+      "status": "pass",
+      "rows": 100,
+      "max_absolute_error": {
+        "ref_logcount": 0.0,
+        "alt_logcount": 0.0,
+        "ref_total_pred_counts": 0.0,
+        "alt_total_pred_counts": 0.0,
+        "counts_log2FC_ALT_vs_REF": 0.0,
+        "delta_accessibility_100bp_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "ref_logcount": [
+          1e-12,
+          1e-12
+        ],
+        "alt_logcount": [
+          1e-12,
+          1e-12
+        ],
+        "ref_total_pred_counts": [
+          1e-12,
+          1e-12
+        ],
+        "alt_total_pred_counts": [
+          1e-12,
+          1e-12
+        ],
+        "counts_log2FC_ALT_vs_REF": [
+          1e-12,
+          1e-12
+        ],
+        "delta_accessibility_100bp_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ]
+      }
+    },
+    "chrombpnet_fivefold_summary.tsv": {
+      "status": "pass",
+      "rows": 20,
+      "max_absolute_error": {
+        "mean_ref_total_pred_counts": 0.0,
+        "mean_alt_total_pred_counts": 0.0,
+        "mean_counts_log2FC_ALT_vs_REF": 0.0,
+        "sd_counts_log2FC_ALT_vs_REF": 0.0,
+        "min_counts_log2FC_ALT_vs_REF": 0.0,
+        "max_counts_log2FC_ALT_vs_REF": 0.0,
+        "mean_delta_accessibility_100bp_ALT_minus_REF": 0.0,
+        "sd_delta_accessibility_100bp_ALT_minus_REF": 0.0,
+        "min_delta_accessibility_100bp_ALT_minus_REF": 0.0,
+        "max_delta_accessibility_100bp_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "mean_ref_total_pred_counts": [
+          1e-12,
+          1e-12
+        ],
+        "mean_alt_total_pred_counts": [
+          1e-12,
+          1e-12
+        ],
+        "mean_counts_log2FC_ALT_vs_REF": [
+          1e-12,
+          1e-12
+        ],
+        "sd_counts_log2FC_ALT_vs_REF": [
+          1e-12,
+          1e-12
+        ],
+        "min_counts_log2FC_ALT_vs_REF": [
+          1e-12,
+          1e-12
+        ],
+        "max_counts_log2FC_ALT_vs_REF": [
+          1e-12,
+          1e-12
+        ],
+        "mean_delta_accessibility_100bp_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ],
+        "sd_delta_accessibility_100bp_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ],
+        "min_delta_accessibility_100bp_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ],
+        "max_delta_accessibility_100bp_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ]
+      }
+    },
+    "deeplift_per_fold_pm100bp.tsv.gz": {
+      "status": "pass",
+      "rows": 20100,
+      "max_absolute_error": {
+        "REF_DeepLIFT": 0.0,
+        "ALT_DeepLIFT": 0.0,
+        "delta_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "REF_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "ALT_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "delta_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ]
+      }
+    },
+    "deeplift_fivefold_mean_pm100bp.tsv": {
+      "status": "pass",
+      "rows": 4020,
+      "max_absolute_error": {
+        "REF_DeepLIFT": 0.0,
+        "ALT_DeepLIFT": 0.0,
+        "delta_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "REF_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "ALT_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "delta_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ]
+      }
+    },
+    "deeplift_main_pm100bp.tsv": {
+      "status": "pass",
+      "rows": 1005,
+      "max_absolute_error": {
+        "REF_DeepLIFT": 0.0,
+        "ALT_DeepLIFT": 0.0,
+        "delta_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "REF_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "ALT_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "delta_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ]
+      }
+    },
+    "deeplift_supplement_pm100bp.tsv": {
+      "status": "pass",
+      "rows": 3015,
+      "max_absolute_error": {
+        "REF_DeepLIFT": 0.0,
+        "ALT_DeepLIFT": 0.0,
+        "delta_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "REF_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "ALT_DeepLIFT": [
+          1e-12,
+          1e-12
+        ],
+        "delta_ALT_minus_REF": [
+          1e-12,
+          1e-12
+        ]
+      }
+    }
+  },
+  "representative_model_check": [
+    {
+      "variant": "g.17421C>A",
+      "frozen_model": "Heart_c8",
+      "minimum_rmse_model": "Heart_c8",
+      "matches_frozen_selection": true,
+      "rmse_from_pointwise_median": {
+        "Heart_c0": 0.0015210272348274538,
+        "Heart_c1": 0.001283558616168564,
+        "Heart_c7": 0.00112763793493059,
+        "Heart_c8": 0.0010826113825747996
+      }
+    },
+    {
+      "variant": "g.17530A>T",
+      "frozen_model": "Heart_c7",
+      "minimum_rmse_model": "Heart_c7",
+      "matches_frozen_selection": true,
+      "rmse_from_pointwise_median": {
+        "Heart_c0": 0.0006317819721443522,
+        "Heart_c1": 0.0006362475920854738,
+        "Heart_c7": 0.0005886255435317967,
+        "Heart_c8": 0.0006215320590420588
+      }
+    },
+    {
+      "variant": "g.17706T>C",
+      "frozen_model": "Heart_c7",
+      "minimum_rmse_model": "Heart_c7",
+      "matches_frozen_selection": true,
+      "rmse_from_pointwise_median": {
+        "Heart_c0": 0.0006556710485638612,
+        "Heart_c1": 0.0006477776329615846,
+        "Heart_c7": 0.00043648970401927194,
+        "Heart_c8": 0.0005189034643943201
+      }
+    },
+    {
+      "variant": "g.17802G>A",
+      "frozen_model": "Heart_c7",
+      "minimum_rmse_model": "Heart_c7",
+      "matches_frozen_selection": true,
+      "rmse_from_pointwise_median": {
+        "Heart_c0": 0.0008837934166712135,
+        "Heart_c1": 0.0007359377945932596,
+        "Heart_c7": 0.000708732443998022,
+        "Heart_c8": 0.0007424987739045618
+      }
+    },
+    {
+      "variant": "g.19020G>T",
+      "frozen_model": "Heart_c8",
+      "minimum_rmse_model": "Heart_c8",
+      "matches_frozen_selection": true,
+      "rmse_from_pointwise_median": {
+        "Heart_c0": 0.0022492211344566386,
+        "Heart_c1": 0.0019601562240594977,
+        "Heart_c7": 0.0019922843419651103,
+        "Heart_c8": 0.0019231305129861955
+      }
+    }
+  ],
+  "status": "pass"
+}

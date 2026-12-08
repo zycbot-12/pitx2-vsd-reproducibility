@@ -1,0 +1,27 @@
+{
+  "assembly": "GRCh38 / hg38",
+  "chrom": "chr4",
+  "tss_pos1": 110623077,
+  "transcript": "NM_000325.6",
+  "strand": "-",
+  "refseqgene": "NG_007120.1",
+  "refseqgene_tss_pos1": 19276,
+  "display_relative_bp": [-2000, 600],
+  "ucsc_api": "https://api.genome.ucsc.edu",
+  "ucsc_reference_track": "ncbiRefSeq",
+  "ucsc_conservation_track": "phastCons100way",
+  "ncbi_efetch": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+  "cacre": {
+    "track_label": "HDMA global acCREs",
+    "track_hub": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/HDMA_trackhub.json",
+    "url": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks//hdma_global_acCREs.bed.gz",
+    "deposit": "https://zenodo.org/records/17427146",
+    "decompressed_bed_md5": "b0cab8b93ed3e1fab1ac678477bf89d7",
+    "snapshot_start_bed0": [110620000, 110630000]
+  },
+  "ventricular_peaks": {
+    "clusters": ["Heart_c0", "Heart_c1", "Heart_c7", "Heart_c8"],
+    "url_template": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/{cluster}/{cluster}__peaks_bpnet.narrowPeak.gz",
+    "snapshot_bed0": [110622000, 110626000]
+  }
+}

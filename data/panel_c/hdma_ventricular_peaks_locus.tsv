@@ -1,0 +1,6 @@
+cluster	chrom	start0	end0	name	score	strand	signal_value	p_value	q_value	peak
+Heart_c0	chr4	110622730	110623730	.	.	.	.	.	.	500
+Heart_c1	chr4	110622731	110623731	.	.	.	.	.	.	500
+Heart_c7	chr4	110622501	110623501	.	.	.	.	.	.	500
+Heart_c7	chr4	110622739	110623739	.	.	.	.	.	.	500
+Heart_c8	chr4	110622732	110623732	.	.	.	.	.	.	500

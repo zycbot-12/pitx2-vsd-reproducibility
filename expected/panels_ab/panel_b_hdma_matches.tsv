@@ -1,0 +1,25 @@
+tf	cell_cluster	annotation	motif_name	best_match_TF	nearest_motif_q
+ZEB1	Heart_c0	nearest TF	456|ZEB/SNAI	ZEB1	0.126
+ZEB1	Heart_c1	nearest TF	456|ZEB/SNAI	ZEB1	0.126
+GATA2	Heart_c0	shared motif family	260|GATA#1	GATA1	0.26622
+GATA2	Heart_c1	shared motif family	260|GATA#1	GATA1	0.26622
+GATA2	Heart_c7	shared motif family	260|GATA#1	GATA1	0.26622
+GATA2	Heart_c8	shared motif family	260|GATA#1	GATA1	0.26622
+GATA3	Heart_c0	shared motif family	260|GATA#1	GATA1	0.26622
+GATA3	Heart_c1	shared motif family	260|GATA#1	GATA1	0.26622
+GATA3	Heart_c7	shared motif family	260|GATA#1	GATA1	0.26622
+GATA3	Heart_c8	shared motif family	260|GATA#1	GATA1	0.26622
+NFIC	Heart_c0	nearest TF	355|NFI#1	NFIC	1.88e-05
+NFIC	Heart_c0	nearest TF	345|MEF2_NFI	NFIC	0.63686
+NFIC	Heart_c0	shared motif family	360|NFIhalf	NFIX	0.32076
+NFIC	Heart_c1	nearest TF	355|NFI#1	NFIC	1.88e-05
+NFIC	Heart_c1	nearest TF	345|MEF2_NFI	NFIC	0.63686
+NFIC	Heart_c1	shared motif family	360|NFIhalf	NFIX	0.32076
+NFIC	Heart_c7	nearest TF	355|NFI#1	NFIC	1.88e-05
+NFIC	Heart_c7	shared motif family	360|NFIhalf	NFIX	0.32076
+NFIC	Heart_c8	nearest TF	355|NFI#1	NFIC	1.88e-05
+NFIC	Heart_c8	nearest TF	345|MEF2_NFI	NFIC	0.63686
+NFIC	Heart_c8	shared motif family	360|NFIhalf	NFIX	0.32076
+USF1	Heart_c0	nearest TF	57|BHLH:USF1/2#1	USF1	0.000594
+USF1	Heart_c1	nearest TF	57|BHLH:USF1/2#1	USF1	0.000594
+USF1	Heart_c8	nearest TF	57|BHLH:USF1/2#1	USF1	0.000594

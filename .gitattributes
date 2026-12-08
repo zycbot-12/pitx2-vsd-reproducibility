@@ -1,0 +1,2 @@
+# Preserve the file bytes recorded in SHA256SUMS on every checkout.
+* -text

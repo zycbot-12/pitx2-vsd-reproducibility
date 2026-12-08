@@ -1,0 +1,6 @@
+variant_id	panel_label	refseqgene_hgvs	chrom	pos1	tss_offset_bp	phastcons100way	overlaps_global_cacre	ventricular_groups_with_peak	ventricular_groups
+V02	V1	NG_007120.1:g.17421C>A	chr4	110624932	-1855	0.669291	0	0	
+V04	V2	NG_007120.1:g.17530A>T	chr4	110624823	-1746	0.275591	0	0	
+V08	V3	NG_007120.1:g.17706T>C	chr4	110624647	-1570	0.984252	1	0	
+V09	V4	NG_007120.1:g.17802G>A	chr4	110624551	-1474	0.00787402	1	0	
+V15	V5	NG_007120.1:g.19020G>T	chr4	110623333	-256	0.00787402	1	4	Heart_c0,Heart_c1,Heart_c7,Heart_c8

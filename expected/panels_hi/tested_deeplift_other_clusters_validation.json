@@ -1,0 +1,85 @@
+{
+  "mode": "full",
+  "stage": "both",
+  "models": [
+    "Heart_c1",
+    "Heart_c7",
+    "Heart_c8"
+  ],
+  "folds": [
+    0
+  ],
+  "runtime": {
+    "torch": "2.5.1+cpu",
+    "bpnet-lite": "0.8.1",
+    "tangermeme": "0.4.3",
+    "numpy": "2.2.6",
+    "numba": "0.61.2",
+    "llvmlite": "0.44.0",
+    "h5py": "3.16.0"
+  },
+  "checks": {
+    "chrombpnet_per_fold.tsv": {
+      "status": "pass",
+      "rows": 15,
+      "max_absolute_error": {
+        "ref_logcount": 1.430511474609375e-06,
+        "alt_logcount": 1.9073486328125e-06,
+        "ref_total_pred_counts": 0.000732421875,
+        "alt_total_pred_counts": 0.0087890625,
+        "counts_log2FC_ALT_vs_REF": 2.0668802771239836e-06,
+        "delta_accessibility_100bp_ALT_minus_REF": 0.0010063648223876953
+      },
+      "tolerances_abs_rel": {
+        "ref_logcount": [
+          2e-05,
+          0
+        ],
+        "alt_logcount": [
+          2e-05,
+          0
+        ],
+        "ref_total_pred_counts": [
+          0.001,
+          2e-05
+        ],
+        "alt_total_pred_counts": [
+          0.001,
+          2e-05
+        ],
+        "counts_log2FC_ALT_vs_REF": [
+          3e-05,
+          0
+        ],
+        "delta_accessibility_100bp_ALT_minus_REF": [
+          0.05,
+          2e-05
+        ]
+      }
+    },
+    "deeplift_per_fold_pm100bp.tsv.gz": {
+      "status": "pass",
+      "rows": 3015,
+      "max_absolute_error": {
+        "REF_DeepLIFT": 0.0,
+        "ALT_DeepLIFT": 0.0,
+        "delta_ALT_minus_REF": 0.0
+      },
+      "tolerances_abs_rel": {
+        "REF_DeepLIFT": [
+          5e-06,
+          0.0001
+        ],
+        "ALT_DeepLIFT": [
+          5e-06,
+          0.0001
+        ],
+        "delta_ALT_minus_REF": [
+          5e-06,
+          0.0001
+        ]
+      }
+    }
+  },
+  "status": "pass"
+}

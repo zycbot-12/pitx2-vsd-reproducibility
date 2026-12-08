@@ -1,0 +1,10 @@
+/results/
+/reproduced/
+/refreshed/
+/work/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.env

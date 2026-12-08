@@ -1,0 +1,251 @@
+panel	variant_label	HGVS	GRCh38_variant	modality	track_id	biosample	stage	raw_score	score_scale
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R304	cardiac muscle cell	embryonic	0.0025539398193359375	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R314	regular cardiac myocyte	adult	0.003513813018798828	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R371	cardiac ventricle fibroblast	adult,unknown	0.0023169517517089844	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R372	cardiac atrium fibroblast	child	0.003719806671142578	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R435	Right ventricle myocardium inferior	adult	0.006011486053466797	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R436	Right ventricle myocardium superior	adult	0.006495952606201172	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R437	left ventricle myocardium inferior	adult	0.005737781524658203	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R438	left ventricle myocardium superior	adult	0.0056304931640625	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R454	heart	adult	0.003924846649169922	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R455	heart	adult	0.0068836212158203125	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R494	right cardiac atrium	adult	0.0037517547607421875	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R495	right cardiac atrium	adult	0.004826545715332031	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R496	left cardiac atrium	adult	0.004146099090576172	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R497	heart right ventricle	adult	0.0018157958984375	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R498	heart right ventricle	adult	0.005433797836303711	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R499	heart left ventricle	adult	0.002948760986328125	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R500	heart left ventricle	adult	0.006670475006103516	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R502	cardiac septum	adult	0.005233049392700195	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R528	right atrium auricular region	adult	0.005423784255981445	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R552	cardiac muscle cell	embryonic	0.002572178840637207	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R596	heart	embryonic	0.0026121139526367188	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R651	left ventricle myocardium	adult	0.004523277282714844	official_native_raw_gene_exon_mask_lfc
+D	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	RNA_SEQ	R652	right atrium auricular region	adult	0.004595279693603516	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R304	cardiac muscle cell	embryonic	0.00436556339263916	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R314	regular cardiac myocyte	adult	0.007901430130004883	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R371	cardiac ventricle fibroblast	adult,unknown	0.006888866424560547	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R372	cardiac atrium fibroblast	child	0.007905960083007812	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R435	Right ventricle myocardium inferior	adult	0.007565498352050781	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R436	Right ventricle myocardium superior	adult	0.007777214050292969	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R437	left ventricle myocardium inferior	adult	0.007426738739013672	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R438	left ventricle myocardium superior	adult	0.007183074951171875	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R454	heart	adult	0.0076558589935302734	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R455	heart	adult	0.007003307342529297	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R494	right cardiac atrium	adult	0.006532907485961914	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R495	right cardiac atrium	adult	0.0067310333251953125	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R496	left cardiac atrium	adult	0.00615239143371582	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R497	heart right ventricle	adult	0.0043697357177734375	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R498	heart right ventricle	adult	0.007131814956665039	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R499	heart left ventricle	adult	0.005603790283203125	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R500	heart left ventricle	adult	0.007999420166015625	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R502	cardiac septum	adult	0.0069122314453125	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R528	right atrium auricular region	adult	0.0067708492279052734	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R552	cardiac muscle cell	embryonic	0.00438237190246582	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R596	heart	embryonic	0.0077478885650634766	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R651	left ventricle myocardium	adult	0.007000446319580078	official_native_raw_gene_exon_mask_lfc
+D	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	RNA_SEQ	R652	right atrium auricular region	adult	0.006996870040893555	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R304	cardiac muscle cell	embryonic	0.001924276351928711	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R314	regular cardiac myocyte	adult	0.0028803348541259766	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R371	cardiac ventricle fibroblast	adult,unknown	0.0017328262329101562	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R372	cardiac atrium fibroblast	child	0.003853321075439453	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R435	Right ventricle myocardium inferior	adult	0.0032186508178710938	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R436	Right ventricle myocardium superior	adult	0.0031256675720214844	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R437	left ventricle myocardium inferior	adult	0.0029397010803222656	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R438	left ventricle myocardium superior	adult	0.003555774688720703	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R454	heart	adult	0.0005507469177246094	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R455	heart	adult	0.0029549598693847656	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R494	right cardiac atrium	adult	0.0014188289642333984	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R495	right cardiac atrium	adult	0.0025823116302490234	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R496	left cardiac atrium	adult	0.0014216899871826172	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R497	heart right ventricle	adult	-0.002766132354736328	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R498	heart right ventricle	adult	0.0030481815338134766	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R499	heart left ventricle	adult	-0.0005135536193847656	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R500	heart left ventricle	adult	0.0038022994995117188	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R502	cardiac septum	adult	0.0026869773864746094	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R528	right atrium auricular region	adult	0.0029480457305908203	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R552	cardiac muscle cell	embryonic	0.0027359724044799805	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R596	heart	embryonic	0.0037660598754882812	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R651	left ventricle myocardium	adult	0.0018253326416015625	official_native_raw_gene_exon_mask_lfc
+D	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	RNA_SEQ	R652	right atrium auricular region	adult	0.0023992061614990234	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R304	cardiac muscle cell	embryonic	-0.004334926605224609	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R314	regular cardiac myocyte	adult	-0.0034761428833007812	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R371	cardiac ventricle fibroblast	adult,unknown	-0.0053348541259765625	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R372	cardiac atrium fibroblast	child	-0.004805564880371094	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R435	Right ventricle myocardium inferior	adult	-0.011475086212158203	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R436	Right ventricle myocardium superior	adult	-0.011705875396728516	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R437	left ventricle myocardium inferior	adult	-0.01154470443725586	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R438	left ventricle myocardium superior	adult	-0.011732101440429688	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R454	heart	adult	-0.012184381484985352	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R455	heart	adult	-0.008008480072021484	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R494	right cardiac atrium	adult	-0.010071277618408203	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R495	right cardiac atrium	adult	-0.009219169616699219	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R496	left cardiac atrium	adult	-0.009495019912719727	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R497	heart right ventricle	adult	-0.015495777130126953	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R498	heart right ventricle	adult	-0.010072708129882812	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R499	heart left ventricle	adult	-0.013772964477539062	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R500	heart left ventricle	adult	-0.008913516998291016	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R502	cardiac septum	adult	-0.009267330169677734	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R528	right atrium auricular region	adult	-0.008569955825805664	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R552	cardiac muscle cell	embryonic	-0.006199359893798828	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R596	heart	embryonic	-0.009004592895507812	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R651	left ventricle myocardium	adult	-0.0093841552734375	official_native_raw_gene_exon_mask_lfc
+D	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	RNA_SEQ	R652	right atrium auricular region	adult	-0.008422613143920898	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R304	cardiac muscle cell	embryonic	-0.008157610893249512	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R314	regular cardiac myocyte	adult	-0.01930713653564453	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R371	cardiac ventricle fibroblast	adult,unknown	-0.010261058807373047	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R372	cardiac atrium fibroblast	child	-0.01671314239501953	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R435	Right ventricle myocardium inferior	adult	-0.019087791442871094	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R436	Right ventricle myocardium superior	adult	-0.019207000732421875	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R437	left ventricle myocardium inferior	adult	-0.020112037658691406	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R438	left ventricle myocardium superior	adult	-0.01932811737060547	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R454	heart	adult	-0.022063016891479492	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R455	heart	adult	-0.011153697967529297	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R494	right cardiac atrium	adult	-0.01482248306274414	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R495	right cardiac atrium	adult	-0.014637470245361328	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R496	left cardiac atrium	adult	-0.011983394622802734	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R497	heart right ventricle	adult	-0.02398204803466797	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R498	heart right ventricle	adult	-0.017591476440429688	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R499	heart left ventricle	adult	-0.02175283432006836	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R500	heart left ventricle	adult	-0.012532711029052734	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R502	cardiac septum	adult	-0.014774799346923828	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R528	right atrium auricular region	adult	-0.008632898330688477	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R552	cardiac muscle cell	embryonic	-0.010499715805053711	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R596	heart	embryonic	-0.025931358337402344	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R651	left ventricle myocardium	adult	-0.01776742935180664	official_native_raw_gene_exon_mask_lfc
+D	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	RNA_SEQ	R652	right atrium auricular region	adult	-0.014603376388549805	official_native_raw_gene_exon_mask_lfc
+E	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	CAGE	C308	cardiac mesenchymal cell		0.0062515577948416895	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	CAGE	C316	cardiac muscle cell		0.004505100346155313	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	CAGE	C353	cardiac fibroblast		0.008273898182467175	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	CAGE	C452	heart		0.011664250849590248	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	CAGE	C504	left cardiac atrium		0.013536185101901457	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	CAGE	C505	heart left ventricle		0.006290933986043878	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	CAGE	C308	cardiac mesenchymal cell		0.006743112358009015	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	CAGE	C316	cardiac muscle cell		0.006626131151322484	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	CAGE	C353	cardiac fibroblast		0.009006128828152712	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	CAGE	C452	heart		0.010193730284951038	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	CAGE	C504	left cardiac atrium		0.008828962170149245	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	CAGE	C505	heart left ventricle		0.008599931769306707	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	CAGE	C308	cardiac mesenchymal cell		0.009532253323568054	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	CAGE	C316	cardiac muscle cell		0.005449189254330906	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	CAGE	C353	cardiac fibroblast		0.006948357992740098	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	CAGE	C452	heart		0.00833200866349095	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	CAGE	C504	left cardiac atrium		0.007706581786905427	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	CAGE	C505	heart left ventricle		0.0045776127167462466	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	CAGE	C308	cardiac mesenchymal cell		0.0037816659769869493	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	CAGE	C316	cardiac muscle cell		-0.0006202562757291926	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	CAGE	C353	cardiac fibroblast		0.0017839068241539558	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	CAGE	C452	heart		0.0021260430757051307	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	CAGE	C504	left cardiac atrium		-0.00042099744417411545	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	CAGE	C505	heart left ventricle		-0.00013113564339847374	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	CAGE	C308	cardiac mesenchymal cell		-0.0230208350224067	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	CAGE	C316	cardiac muscle cell		-0.03554970971664157	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	CAGE	C353	cardiac fibroblast		-0.041434605437919665	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	CAGE	C452	heart		-0.027472080068772223	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	CAGE	C504	left cardiac atrium		-0.017218589877386774	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+E	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	CAGE	C505	heart left ventricle		-0.020466665289769728	local_TSS_center501_negative_strand_log2_sum_plus1_ratio
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A121	Right ventricle myocardium inferior	adult	-0.015270233154296875	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A122	Right ventricle myocardium superior	adult	-0.0034923553466796875	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A123	left ventricle myocardium superior	adult	-0.012178182601928711	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A140	right cardiac atrium	adult	-0.019646167755126953	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A141	left cardiac atrium	adult	-0.016567468643188477	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A142	heart right ventricle	adult	-0.014210700988769531	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A143	heart left ventricle	adult	-0.017481565475463867	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	ATAC	A144	cardiac septum	adult	-0.019053936004638672	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A121	Right ventricle myocardium inferior	adult	0.024259090423583984	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A122	Right ventricle myocardium superior	adult	0.021599292755126953	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A123	left ventricle myocardium superior	adult	0.023975610733032227	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A140	right cardiac atrium	adult	0.022660255432128906	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A141	left cardiac atrium	adult	0.019411802291870117	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A142	heart right ventricle	adult	0.02524423599243164	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A143	heart left ventricle	adult	0.025878429412841797	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	ATAC	A144	cardiac septum	adult	0.02515268325805664	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A121	Right ventricle myocardium inferior	adult	0.029407262802124023	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A122	Right ventricle myocardium superior	adult	0.0256195068359375	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A123	left ventricle myocardium superior	adult	0.030162811279296875	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A140	right cardiac atrium	adult	0.033637285232543945	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A141	left cardiac atrium	adult	0.03422880172729492	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A142	heart right ventricle	adult	0.029758453369140625	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A143	heart left ventricle	adult	0.03671407699584961	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	ATAC	A144	cardiac septum	adult	0.032135009765625	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A121	Right ventricle myocardium inferior	adult	-0.0063517093658447266	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A122	Right ventricle myocardium superior	adult	-0.012127161026000977	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A123	left ventricle myocardium superior	adult	-0.010968685150146484	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A140	right cardiac atrium	adult	-0.006418943405151367	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A141	left cardiac atrium	adult	-0.0007443428039550781	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A142	heart right ventricle	adult	9.560585021972656e-05	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A143	heart left ventricle	adult	-0.0007815361022949219	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	ATAC	A144	cardiac septum	adult	0.005505561828613281	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A121	Right ventricle myocardium inferior	adult	-0.01837921142578125	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A122	Right ventricle myocardium superior	adult	-0.02470684051513672	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A123	left ventricle myocardium superior	adult	-0.022894859313964844	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A140	right cardiac atrium	adult	-0.011906623840332031	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A141	left cardiac atrium	adult	-0.020180702209472656	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A142	heart right ventricle	adult	-0.014527320861816406	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A143	heart left ventricle	adult	-0.010996818542480469	official_native_raw_variant_center501_DIFF_LOG2_SUM
+F	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	ATAC	A144	cardiac septum	adult	-0.007630348205566406	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D025	cardiac muscle cell	unknown	0.028255224227905273	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D059	cardiac fibroblast	adult	0.025995254516601562	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D203	Right ventricle myocardium inferior	adult	-0.07793724536895752	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D204	Right ventricle myocardium superior	adult	-0.0619579553604126	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D205	left ventricle myocardium inferior	adult	-0.07314014434814453	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D206	left ventricle myocardium superior	adult	-0.054937005043029785	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D221	heart	embryonic	0.04081153869628906	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D255	right cardiac atrium	adult	-0.055312514305114746	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D256	left cardiac atrium	adult	-0.08869171142578125	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D257	heart right ventricle	adult	-0.026056289672851562	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D258	heart left ventricle	adult	-0.06404566764831543	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D259	cardiac septum	adult	-0.10178661346435547	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V1	NG_007120.1:g.17421C>A	chr4:110624932:G>T	DNASE	D286	right atrium auricular region	adult	-0.10811185836791992	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D025	cardiac muscle cell	unknown	-0.02084493637084961	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D059	cardiac fibroblast	adult	-0.004054069519042969	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D203	Right ventricle myocardium inferior	adult	0.0035752058029174805	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D204	Right ventricle myocardium superior	adult	0.0019979476928710938	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D205	left ventricle myocardium inferior	adult	0.002111196517944336	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D206	left ventricle myocardium superior	adult	0.0036922693252563477	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D221	heart	embryonic	0.012867927551269531	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D255	right cardiac atrium	adult	0.001103520393371582	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D256	left cardiac atrium	adult	-0.0020520687103271484	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D257	heart right ventricle	adult	0.0022039413452148438	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D258	heart left ventricle	adult	0.00400853157043457	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D259	cardiac septum	adult	0.0033333301544189453	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V2	NG_007120.1:g.17530A>T	chr4:110624823:T>A	DNASE	D286	right atrium auricular region	adult	-0.0026183128356933594	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D025	cardiac muscle cell	unknown	0.016889095306396484	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D059	cardiac fibroblast	adult	-0.006072998046875	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D203	Right ventricle myocardium inferior	adult	0.01526021957397461	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D204	Right ventricle myocardium superior	adult	0.006025075912475586	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D205	left ventricle myocardium inferior	adult	0.010754108428955078	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D206	left ventricle myocardium superior	adult	0.012628018856048584	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D221	heart	embryonic	0.013894081115722656	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D255	right cardiac atrium	adult	0.0063751935958862305	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D256	left cardiac atrium	adult	0.011880159378051758	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D257	heart right ventricle	adult	0.008385419845581055	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D258	heart left ventricle	adult	0.012967586517333984	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D259	cardiac septum	adult	0.03278350830078125	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V3	NG_007120.1:g.17706T>C	chr4:110624647:A>G	DNASE	D286	right atrium auricular region	adult	0.031178712844848633	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D025	cardiac muscle cell	unknown	0.023771286010742188	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D059	cardiac fibroblast	adult	0.020985126495361328	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D203	Right ventricle myocardium inferior	adult	-0.0110856294631958	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D204	Right ventricle myocardium superior	adult	-0.013869166374206543	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D205	left ventricle myocardium inferior	adult	-0.02725076675415039	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D206	left ventricle myocardium superior	adult	-0.007950365543365479	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D221	heart	embryonic	0.007110595703125	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D255	right cardiac atrium	adult	-0.007710099220275879	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D256	left cardiac atrium	adult	-0.01932835578918457	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D257	heart right ventricle	adult	-0.026732683181762695	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D258	heart left ventricle	adult	-0.02730870246887207	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D259	cardiac septum	adult	-0.042592763900756836	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V4	NG_007120.1:g.17802G>A	chr4:110624551:C>T	DNASE	D286	right atrium auricular region	adult	-0.06332063674926758	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D025	cardiac muscle cell	unknown	-0.011694908142089844	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D059	cardiac fibroblast	adult	0.008296012878417969	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D203	Right ventricle myocardium inferior	adult	0.002063751220703125	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D204	Right ventricle myocardium superior	adult	-0.008742332458496094	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D205	left ventricle myocardium inferior	adult	-0.021955490112304688	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D206	left ventricle myocardium superior	adult	-0.012028694152832031	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D221	heart	embryonic	-0.0006561279296875	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D255	right cardiac atrium	adult	-0.018035888671875	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D256	left cardiac atrium	adult	-0.017075538635253906	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D257	heart right ventricle	adult	-0.02010822296142578	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D258	heart left ventricle	adult	-0.018171310424804688	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D259	cardiac septum	adult	-0.006899833679199219	official_native_raw_variant_center501_DIFF_LOG2_SUM
+G	V5	NG_007120.1:g.19020G>T	chr4:110623333:C>A	DNASE	D286	right atrium auricular region	adult	-0.005089759826660156	official_native_raw_variant_center501_DIFF_LOG2_SUM

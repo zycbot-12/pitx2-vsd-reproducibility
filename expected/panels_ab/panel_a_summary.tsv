@@ -1,0 +1,11 @@
+stage_pcw	subtype	donors	cells	detected_cells	detected_percent	mean_expression	subtype_label	stage_donors	earliest_week	latest_week
+4–8	VentricularCardiomyocytesLeftCompact	8	2203	121	6.954252800978189	0.058863748770088827	LV compact	8	6	8
+4–8	VentricularCardiomyocytesLeftTrabeculated	8	903	23	2.241588271880495	0.012702682009336467	LV trabeculated	8	6	8
+4–8	VentricularCardiomyocytesRightCompact	8	1817	59	3.4655137036209624	0.02563837612404783	RV compact	8	6	8
+4–8	VentricularCardiomyocytesRightTrabeculated	8	411	7	1.4625305250305252	0.00913148976700956	RV trabeculated	8	6	8
+4–8	VentricularCardiomyocytesCycling	8	2000	105	5.9899722671259115	0.042995960418722654	Cycling ventricular	8	6	8
+9–13	VentricularCardiomyocytesLeftCompact	2	212	8	6.332585390177013	0.03275667849813902	LV compact	2	9	10
+9–13	VentricularCardiomyocytesLeftTrabeculated	2	217	3	6.0	0.03654188990592957	LV trabeculated	2	9	10
+9–13	VentricularCardiomyocytesRightCompact	2	627	5	0.42016806722689076	0.003218992242292196	RV compact	2	9	10
+9–13	VentricularCardiomyocytesRightTrabeculated	2	90	0	0.0	0.0	RV trabeculated	2	9	10
+9–13	VentricularCardiomyocytesCycling	2	340	5	3.125	0.026443706173449752	Cycling ventricular	2	9	10

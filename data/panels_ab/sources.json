@@ -1,0 +1,86 @@
+{
+  "HDMA_table_s6.tsv": {
+    "url": "https://raw.githubusercontent.com/GreenleafLab/HDMA/22add20975249a55856f94915c7ce7636056119d/tables/table_s6.tsv",
+    "sha256_uncompressed_payload": "b090080257a8bda06d89dee062df1d5ddbaa1879e2c4ba0ea2206e8a32dbc3af"
+  },
+  "HDMA_TF-MoDISco_mapping.tsv": {
+    "url": "https://zenodo.org/records/16747618/files/merged_modisco_patterns_map.tsv?download=1",
+    "sha256_uncompressed_payload": "5108917dce3f07d2f4d701ea451ee98facdbecb3927506087a0a542622b51813"
+  },
+  "obs_small.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/annotations/obs?annotation-name=donor&annotation-name=week&annotation-name=fine_grain&annotation-name=cell_or_nuclei&annotation-name=modality",
+    "sha256_uncompressed_payload": "3936b3a9b4babf3c88bac1180a7fefe6dae7e69385f15541ae27779ef1ab4892"
+  },
+  "var_names.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/annotations/var?annotation-name=name_0&annotation-name=gene_id",
+    "sha256_uncompressed_payload": "cf38e4533741688d0629556d8c77e591c72fac61848327f91652e197a510bb11"
+  },
+  "ncounts.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/annotations/obs?annotation-name=n_counts",
+    "sha256_uncompressed_payload": "8319b09306f920d8fec20396e80a1ec501956c6453b75e62113e458f1fea8210"
+  },
+  "pitx2.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=PITX2",
+    "sha256_uncompressed_payload": "5afaacd49a8da28c400f764286ee60eeec586365036671aec90de7c4b255d10b"
+  },
+  "TF_NR4A2.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=NR4A2",
+    "sha256_uncompressed_payload": "74c91e464b6e45bfb1a27401bc26f115664476c0d3055be5c406a76d4253d072"
+  },
+  "TF_ZEB1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=ZEB1",
+    "sha256_uncompressed_payload": "18ac9a21796d198741cc94d72cc93ba497569c46f83f88cc327c99bab4103161"
+  },
+  "TF_FOXC1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=FOXC1",
+    "sha256_uncompressed_payload": "4eb8199412659eaaebe6fd97d4ffc2b000b07346e935ed0c1d7f28ed12ed7fd7"
+  },
+  "TF_HOXA5.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=HOXA5",
+    "sha256_uncompressed_payload": "e05b4d0d9ac14fc46f46eb08b6c5f21f7046c133073520153d0e6e4506a38c63"
+  },
+  "TF_CEBPA.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=CEBPA",
+    "sha256_uncompressed_payload": "e4a383cb7dea1f27fdca7e93b2395a2bff8372ac5e31e615aee17398da0d899d"
+  },
+  "TF_FOXL1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=FOXL1",
+    "sha256_uncompressed_payload": "f92d8aaef7945edc6b69579073f112bc3ee7ac4165c9b6842d27199af83007c5"
+  },
+  "TF_NFKB1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=NFKB1",
+    "sha256_uncompressed_payload": "36180183a66a50802e664f16a53bad565eb71d919e5ee4d7a6f678fe6fc9d279"
+  },
+  "TF_GATA2.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=GATA2",
+    "sha256_uncompressed_payload": "cddb5f1513b63fdd2712437db449198a76f2c7439c8f26ee424bc2636e674d9e"
+  },
+  "TF_GATA3.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=GATA3",
+    "sha256_uncompressed_payload": "1d5108ff3adc4dc71423b6b4cef117b2024f47d9af45f324fc94758900ebf418"
+  },
+  "TF_FOXI1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=FOXI1",
+    "sha256_uncompressed_payload": "8c8eb6a5630289032baaab34315a2606bf2d4b53fa86cd09241738c4e52c7266"
+  },
+  "TF_NFIC.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=NFIC",
+    "sha256_uncompressed_payload": "2cef4f338afc352dfe0c8cb210bc75ee090ff3dfea81057da782361262f4d273"
+  },
+  "TF_SPIB.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=SPIB",
+    "sha256_uncompressed_payload": "ad66216bfe6dfc49aa562d207c73398a38530733f9d08b63c6e4582391ead483"
+  },
+  "TF_USF1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=USF1",
+    "sha256_uncompressed_payload": "4e91156bc1ae50f291011f6cc619e3edf0fc5a5fa2a2f0933bec606a2278a1f9"
+  },
+  "TF_STAT1.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=STAT1",
+    "sha256_uncompressed_payload": "291e62e9b6d74eb3f4d82cba7d552b8063cce35fe83d8e59eeee80bc42daa6c7"
+  },
+  "TF_STAT3.bin": {
+    "url": "https://www.heartcellatlas.org/foetal/global/api/v0.2/data/var?var%3Aname_0=STAT3",
+    "sha256_uncompressed_payload": "d603800f9457d50dfb1b564535cddbf76a9dae0771f4e376f6ee16432170b1a9"
+  }
+}

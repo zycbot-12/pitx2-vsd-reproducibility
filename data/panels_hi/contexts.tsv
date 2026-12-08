@@ -1,0 +1,21 @@
+cell_model	cell_subtype	variant	chrom	position_1based	ref	alt	overlapping_HDMA_training_peaks	context_mode	input_start0	input_end0_exclusive	output_start0	output_end0_exclusive	variant_output_index0	training_peaks_BED0	distance_to_nearest_training_peak_bp
+Heart_c0	vCM 1	g.17421C>A	chr4	110624932	G	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623874	110625988	110624431	110625431	500		1202
+Heart_c0	vCM 1	g.17530A>T	chr4	110624823	T	A	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623765	110625879	110624322	110625322	500		1093
+Heart_c0	vCM 1	g.17706T>C	chr4	110624647	A	G	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623589	110625703	110624146	110625146	500		917
+Heart_c0	vCM 1	g.17802G>A	chr4	110624551	C	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623493	110625607	110624050	110625050	500		821
+Heart_c0	vCM 1	g.19020G>T	chr4	110623333	C	A	1	observed_HDMA_training_peak_centered	110622173	110624287	110622730	110623730	602	chr4:110622730-110623730	0
+Heart_c1	vCM 2	g.17421C>A	chr4	110624932	G	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623874	110625988	110624431	110625431	500		1201
+Heart_c1	vCM 2	g.17530A>T	chr4	110624823	T	A	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623765	110625879	110624322	110625322	500		1092
+Heart_c1	vCM 2	g.17706T>C	chr4	110624647	A	G	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623589	110625703	110624146	110625146	500		916
+Heart_c1	vCM 2	g.17802G>A	chr4	110624551	C	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623493	110625607	110624050	110625050	500		820
+Heart_c1	vCM 2	g.19020G>T	chr4	110623333	C	A	1	observed_HDMA_training_peak_centered	110622174	110624288	110622731	110623731	601	chr4:110622731-110623731	0
+Heart_c7	vCM 3	g.17421C>A	chr4	110624932	G	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623874	110625988	110624431	110625431	500		1193
+Heart_c7	vCM 3	g.17530A>T	chr4	110624823	T	A	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623765	110625879	110624322	110625322	500		1084
+Heart_c7	vCM 3	g.17706T>C	chr4	110624647	A	G	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623589	110625703	110624146	110625146	500		908
+Heart_c7	vCM 3	g.17802G>A	chr4	110624551	C	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623493	110625607	110624050	110625050	500		812
+Heart_c7	vCM 3	g.19020G>T	chr4	110623333	C	A	1	observed_HDMA_training_peak_centered	110622182	110624296	110622739	110623739	593	chr4:110622501-110623501,chr4:110622739-110623739	0
+Heart_c8	Cycling vCM	g.17421C>A	chr4	110624932	G	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623874	110625988	110624431	110625431	500		1200
+Heart_c8	Cycling vCM	g.17530A>T	chr4	110624823	T	A	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623765	110625879	110624322	110625322	500		1091
+Heart_c8	Cycling vCM	g.17706T>C	chr4	110624647	A	G	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623589	110625703	110624146	110625146	500		915
+Heart_c8	Cycling vCM	g.17802G>A	chr4	110624551	C	T	0	variant_centered_outside_HDMA_training_peaks_exploratory	110623493	110625607	110624050	110625050	500		819
+Heart_c8	Cycling vCM	g.19020G>T	chr4	110623333	C	A	1	observed_HDMA_training_peak_centered	110622175	110624289	110622732	110623732	600	chr4:110622732-110623732	0

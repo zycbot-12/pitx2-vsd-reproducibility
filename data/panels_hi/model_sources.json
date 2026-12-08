@@ -1,0 +1,133 @@
+{
+  "reference": {
+    "assembly": "GRCh38.p14",
+    "accession": "NC_000004.12",
+    "region_start_1based": 110615423,
+    "region_end_1based": 110642352,
+    "sha256": "446e483122e671ae67a08618225647431dbe79e67dd9b0ab3b58b9510f9b40a7",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000004.12&seq_start=110615423&seq_stop=110642352&rettype=fasta&retmode=text"
+  },
+  "model_collection_doi": "10.5281/zenodo.15048278",
+  "atlas_doi": "10.1038/s41586-026-10326-9",
+  "models": {
+    "Heart_c0": {
+      "archive_filename": "Heart_c0.gz",
+      "archive_url": "https://zenodo.org/records/15048278/files/Heart_c0.gz?download=1",
+      "archive_bytes": 471893083,
+      "archive_md5": "b3606f0eb2ce3f93db5ea21637e04e6c",
+      "training_peaks_url": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Heart_c0/Heart_c0__peaks_bpnet.narrowPeak.gz",
+      "weights": {
+        "0": {
+          "filename": "Heart_c0__fold_0__chrombpnet_nobias.h5",
+          "sha256": "a59a95bec305c4cbf83234ece705e9b59357847285536f2078039befcd1c9738"
+        },
+        "1": {
+          "filename": "Heart_c0__fold_1__chrombpnet_nobias.h5",
+          "sha256": "ff9f03bff69fef66b444ffb7d10795ca91e238fd8a7b4f281a1cca31c3b032c2"
+        },
+        "2": {
+          "filename": "Heart_c0__fold_2__chrombpnet_nobias.h5",
+          "sha256": "4bd9967f8bd918f422921732dd01ecdbc13cd1cb7430879286741305dc235222"
+        },
+        "3": {
+          "filename": "Heart_c0__fold_3__chrombpnet_nobias.h5",
+          "sha256": "2cc45d44329a726c92325e0e09a8c16500c7b2ab7f710d64664606b76b99a824"
+        },
+        "4": {
+          "filename": "Heart_c0__fold_4__chrombpnet_nobias.h5",
+          "sha256": "fa177e3a4d6c1e5a57672b6add523903c06c6d5cf20dcee0f41f9bcc137e3933"
+        }
+      }
+    },
+    "Heart_c1": {
+      "archive_filename": "Heart_c1.gz",
+      "archive_url": "https://zenodo.org/records/15048278/files/Heart_c1.gz?download=1",
+      "archive_bytes": 471321829,
+      "archive_md5": "54f8070f6cd91722fdd746a068e060a2",
+      "training_peaks_url": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Heart_c1/Heart_c1__peaks_bpnet.narrowPeak.gz",
+      "weights": {
+        "0": {
+          "filename": "Heart_c1__fold_0__chrombpnet_nobias.h5",
+          "sha256": "e306965e571fb0e129d6c95720c34e6f5a8a105b9c724e5fe71403dfbdd427d0"
+        },
+        "1": {
+          "filename": "Heart_c1__fold_1__chrombpnet_nobias.h5",
+          "sha256": "68441a8593900a8d24078dcb137f4979ab967fc206fc9bfed6b2b70a90efd6e5"
+        },
+        "2": {
+          "filename": "Heart_c1__fold_2__chrombpnet_nobias.h5",
+          "sha256": "14f29c93033d66bc118ac2d4160a1db218fd45362cb5687ae78d3e06a1dd9954"
+        },
+        "3": {
+          "filename": "Heart_c1__fold_3__chrombpnet_nobias.h5",
+          "sha256": "324787d594f60885b8a43d0954038e649a20af38ef73f0f79880b37f2c44c81d"
+        },
+        "4": {
+          "filename": "Heart_c1__fold_4__chrombpnet_nobias.h5",
+          "sha256": "d5b86a51e9571784420520b4fea45cd72aa751cc218eeaf292aec52024d734e6"
+        }
+      },
+      "training_peaks_sha256": "de3bd394f9362c840db7191b21f4e1ae16d67621bfb65b7a9b7e432e3d15ef09"
+    },
+    "Heart_c7": {
+      "archive_filename": "Heart_c7.gz",
+      "archive_url": "https://zenodo.org/records/15048278/files/Heart_c7.gz?download=1",
+      "archive_bytes": 472366522,
+      "archive_md5": "448fad451cd9fbadc17c763ced849a3c",
+      "training_peaks_url": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Heart_c7/Heart_c7__peaks_bpnet.narrowPeak.gz",
+      "weights": {
+        "0": {
+          "filename": "Heart_c7__fold_0__chrombpnet_nobias.h5",
+          "sha256": "cd79940f10a78a79fa0a134a7ed9ee0e86466cd76062e9af6a59edf11f1da0fd"
+        },
+        "1": {
+          "filename": "Heart_c7__fold_1__chrombpnet_nobias.h5",
+          "sha256": "ed57f2b1f29712c364a5afb82433cff24032e54fbda95eb0529f6b3286dff232"
+        },
+        "2": {
+          "filename": "Heart_c7__fold_2__chrombpnet_nobias.h5",
+          "sha256": "967c698790d1b5287906437e8cfd481573b31c967f650fcf80f188b46b8d8e8f"
+        },
+        "3": {
+          "filename": "Heart_c7__fold_3__chrombpnet_nobias.h5",
+          "sha256": "0e369ea67dff44022f31e9fc830813bba32c90f3705b7ad2f0f0e540d6e078a9"
+        },
+        "4": {
+          "filename": "Heart_c7__fold_4__chrombpnet_nobias.h5",
+          "sha256": "b77cc49842d38e6418ad45981ae94ba7c5e1c125c0dfb28e9b862c7b7a2aa86d"
+        }
+      },
+      "training_peaks_sha256": "d05a3e880cf4f2526b17f92f0e6a7ccd0567d10f04b5cad26c79d0200f3e9347"
+    },
+    "Heart_c8": {
+      "archive_filename": "Heart_c8.gz",
+      "archive_url": "https://zenodo.org/records/15048278/files/Heart_c8.gz?download=1",
+      "archive_bytes": 471387463,
+      "archive_md5": "f2d8a4e660db420e7baedd8ca242ecab",
+      "training_peaks_url": "https://human-dev-multiome-atlas.s3.amazonaws.com/tracks/Heart_c8/Heart_c8__peaks_bpnet.narrowPeak.gz",
+      "weights": {
+        "0": {
+          "filename": "Heart_c8__fold_0__chrombpnet_nobias.h5",
+          "sha256": "eb24521c336508b815ecfe4f16d2e2a6d51202b740ccb86611db74567144f566"
+        },
+        "1": {
+          "filename": "Heart_c8__fold_1__chrombpnet_nobias.h5",
+          "sha256": "25580b34f59afd278f7e50400850a965074d84173d87bf09fc75fc4bf0a409c1"
+        },
+        "2": {
+          "filename": "Heart_c8__fold_2__chrombpnet_nobias.h5",
+          "sha256": "4aa34358bec0c91a1210d096aced9a431f7092fe0fc1cccba37fc1ca6bb0eb46"
+        },
+        "3": {
+          "filename": "Heart_c8__fold_3__chrombpnet_nobias.h5",
+          "sha256": "fb11123bcd665b865f27af613cd3be080e1f85ba82986485af05fc5df56c7818"
+        },
+        "4": {
+          "filename": "Heart_c8__fold_4__chrombpnet_nobias.h5",
+          "sha256": "263090f29bfc6a3574c8503bd30dae504e0d729ae89bb6f951ee78423f5980d5"
+        }
+      },
+      "training_peaks_sha256": "abb5af22206485a7884b41894d5e00a07d8b37f0b80a22a4f98078658cbf948e"
+    }
+  }
+}

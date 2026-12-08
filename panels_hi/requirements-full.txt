@@ -1,0 +1,9 @@
+# Install PyTorch separately using the official CPU wheel index.
+# Install bpnet-lite==0.8.1 and tangermeme==0.4.3 with --no-deps after this file.
+numpy==2.2.6
+numba==0.61.2
+llvmlite==0.44.0
+h5py==3.16.0
+pandas>=2.2,<4
+pyfaidx>=0.8,<1
+tqdm>=4.66,<5
